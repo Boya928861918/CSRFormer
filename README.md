@@ -26,7 +26,3 @@ It preserves the current pipeline logic while packaging the canonical P1-P8 stag
 - `P7_apply_to_allsky.py`
 - `P8_input_importance.py`
 
-## Important note
-
-The packaged scripts intentionally retain the original hard-coded external data and model paths from the source notebooks/scripts.
-Update those paths only if your submission environment uses different storage locations.
