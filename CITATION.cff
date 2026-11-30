@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the following metadata."
+
+title: "CSRFormer: Source Code for Reconstructing Instantaneous Global-Ocean Clear-Sky Radiative Fluxes"
+
+type: software
+
+authors:
+  - family-names: Zheng
+    given-names: Boyang
+    affiliation: Nanjing University
+
+version: "1.0.0"
+
+license: MIT
+
+repository-code: "https://github.com/Boya928861918/CSRFormer"
+
+abstract: >
+  CSRFormer is a physically constrained Transformer framework
+  for reconstructing instantaneous top-of-atmosphere clear-sky
+  shortwave and longwave radiative fluxes over the global ocean.
+  This software provides the main workflow for data preprocessing,
+  spatiotemporal collocation, dataset construction, model training,
+  evaluation, all-sky inference, and feature importance analysis.
+
+keywords:
+  - CSRFormer
+  - CERES
+  - Clear-sky radiative flux
+  - Cloud radiative effect
+  - Transformer
+  - Remote sensing
+  - Atmospheric radiation
+  - Deep learning
+
+references:
+  - type: data
+    title: "CSRFormer: An Instantaneous Global-ocean Clear-sky Radiative Flux Dataset Derived From CERES"
+    authors:
+      - family-names: Zheng
+        given-names: Boyang
+      - family-names: Zhu
+        given-names: Yannian
+      - family-names: Cao
+        given-names: Yang
+      - family-names: Huang
+        given-names: Kang-En
+      - family-names: Liu
+        given-names: Jihu
+      - family-names: Wang
+        given-names: Yichuan
+      - family-names: Shi
+        given-names: Jun
+      - family-names: Wei
+        given-names: Yicheng
+      - family-names: Rosenfeld
+        given-names: Daniel
+      - family-names: Zhou
+        given-names: Chen
+      - family-names: Wang
+        given-names: Minghuai
+    year: 2026
+    version: "v2"
+    doi: "10.5281/zenodo.20091885"
