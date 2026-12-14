@@ -1,3 +1,7 @@
+[![Paper DOI](https://img.shields.io/badge/DOI-10.5194%2Fessd--18--9571--2026-blue)](https://doi.org/10.5194/essd-18-9571-2026)
+[![Dataset DOI](https://img.shields.io/badge/Dataset-Zenodo-orange)](https://doi.org/10.5281/zenodo.20091885)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 # CSRFormer
 
 **An Instantaneous Global-Ocean Clear-Sky Radiative Flux Dataset Derived from CERES**
