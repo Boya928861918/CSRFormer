@@ -91,13 +91,60 @@ This is the first official software release of CSRFormer associated with the rev
 
 ## Citation
 
-If you use CSRFormer or its associated dataset in your research, please cite the corresponding ESSD publication, dataset, and software release, as appropriate.
+If you use CSRFormer or its associated dataset in your research,
+please cite the following publication and the corresponding
+dataset or source code, as appropriate.
 
-**Dataset:**
+### Paper
 
-Zheng, B., Zhu, Y., Cao, Y., Huang, K.-E., Liu, J., Wang, Y., Shi, J., Wei, Y., Rosenfeld, D., Zhou, C., and Wang, M.: CSRFormer: An Instantaneous Global-ocean Clear-sky Radiative Flux Dataset Derived From CERES, Zenodo [data set], https://doi.org/10.5281/zenodo.20091885, 2026.
+Zheng, B., Zhu, Y., Cao, Y., Huang, K.-E., Liu, J.,
+Wang, Y., Shi, J., Wei, Y., Rosenfeld, D., Zhou, C.,
+and Wang, M.: CSRFormer: an instantaneous global-ocean
+clear-sky radiative flux dataset derived from CERES,
+Earth Syst. Sci. Data, 18, 9571–9605,
+https://doi.org/10.5194/essd-18-9571-2026, 2026.
 
-Software citation information is provided in `CITATION.cff`.
+### BibTeX
+
+```bibtex
+@article{zheng2026csrformer,
+  author    = {Zheng, B. and Zhu, Y. and Cao, Y. and
+               Huang, K.-E. and Liu, J. and Wang, Y. and
+               Shi, J. and Wei, Y. and Rosenfeld, D. and
+               Zhou, C. and Wang, M.},
+  title     = {{CSRFormer}: an instantaneous global-ocean
+               clear-sky radiative flux dataset derived
+               from {CERES}},
+  journal   = {Earth System Science Data},
+  volume    = {18},
+  number    = {12},
+  pages     = {9571--9605},
+  year      = {2026},
+  publisher = {Copernicus Publications},
+  doi       = {10.5194/essd-18-9571-2026},
+  url       = {https://essd.copernicus.org/articles/18/9571/2026/}
+}
+```
+
+### Dataset
+
+Zheng, B., Zhu, Y., Cao, Y., Huang, K.-E., Liu, J.,
+Wang, Y., Shi, J., Wei, Y., Rosenfeld, D., Zhou, C.,
+and Wang, M.: CSRFormer: An Instantaneous Global-ocean
+Clear-sky Radiative Flux Dataset Derived From CERES,
+Zenodo [data set], Version 2,
+https://doi.org/10.5281/zenodo.20091885, 2026.
+
+### Source Code
+
+Zheng, B.: CSRFormer: Source code for reconstructing
+instantaneous global-ocean clear-sky radiative fluxes,
+GitHub [code],
+https://github.com/Boya928861918/CSRFormer, 2026.
+
+Machine-readable citation metadata is available in
+[CITATION.cff](CITATION.cff).
+
 
 ## License
 
