@@ -63,3 +63,36 @@ references:
     year: 2026
     version: "v2"
     doi: "10.5281/zenodo.20091885"
+
+preferred-citation:
+  type: article
+  title: "CSRFormer: an instantaneous global-ocean clear-sky radiative flux dataset derived from CERES"
+  authors:
+    - family-names: Zheng
+      given-names: Boyang
+    - family-names: Zhu
+      given-names: Yannian
+    - family-names: Cao
+      given-names: Yang
+    - family-names: Huang
+      given-names: Kang-En
+    - family-names: Liu
+      given-names: Jihu
+    - family-names: Wang
+      given-names: Yichuan
+    - family-names: Shi
+      given-names: Jun
+    - family-names: Wei
+      given-names: Yicheng
+    - family-names: Rosenfeld
+      given-names: Daniel
+    - family-names: Zhou
+      given-names: Chen
+    - family-names: Wang
+      given-names: Minghuai
+  journal: "Earth System Science Data"
+  volume: 18
+  year: 2026
+  start: 9571
+  url: "https://essd.copernicus.org/articles/18/9571/2026/"
+
